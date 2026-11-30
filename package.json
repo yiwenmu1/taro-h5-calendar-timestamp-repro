@@ -1,0 +1,15 @@
+{
+  "name": "taro-h5-calendar-timestamp-repro",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@tarojs/taro-h5": "4.3.3",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
